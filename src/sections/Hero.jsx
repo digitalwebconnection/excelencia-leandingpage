@@ -25,15 +25,40 @@ const RegistrationForm = () => {
     return true;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validate()) return;
+    
     setLoading(true);
-    setTimeout(() => {
+
+    // Prepare Web3Forms Data
+    const formData = new FormData();
+    formData.append("access_key", "99f8361f-e5e4-493d-ae0a-6f3acd3d4274");
+    formData.append("name", form.name);
+    formData.append("phone", form.phone);
+    formData.append("email", form.email);
+    formData.append("subject", "New Webinar Registration");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setRegisteredEmail(form.email);
+        setSuccess(true);
+        toast.success("Registration Successful!");
+      } else {
+        toast.error(data.message || "Something went wrong.");
+      }
+    } catch (error) {
+      toast.error("Network error. Please try again later.");
+    } finally {
       setLoading(false);
-      setRegisteredEmail(form.email);
-      setSuccess(true);
-    }, 800);
+    }
   };
 
   const handleReset = () => {
@@ -48,7 +73,7 @@ const RegistrationForm = () => {
         data-testid="registration-success"
         className="flex flex-col items-center justify-center py-12 px-8 text-center"
       >
-        <div className="w-20 h-20 rounded-full bg-linear-to-br from-green-400 to-gold flex items-center justify-center mb-6 shadow-lg">
+        <div className="w-20 h-20 rounded-full bg-linear-to-br from-green-400 to-amber-500 flex items-center justify-center mb-6 shadow-lg">
           <CheckCircle2 size={40} className="text-white" />
         </div>
         <h3 className="font-display text-3xl text-ink font-semibold mb-3">
