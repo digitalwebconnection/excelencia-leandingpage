@@ -84,8 +84,8 @@ const Reviews = () => {
           </p>
 
           <h2 className="font-display max-w-xl mx-auto text-4xl sm:text-5xl lg:text-6xl text-ink mb-5">
-            Real journeys. <br />
-            <span className="text-gold">Real results.</span>
+            Real Journeys. <br />
+            <span className="text-gold">Real Results.</span>
           </h2>
         </div>
 

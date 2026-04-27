@@ -29,8 +29,8 @@ const Hosts = () => {
           </p>
 
           <h2 className="text-3xl md:text-5xl font-serif text-gray-900 leading-tight">
-            Two experts. One <br /> <span className=" text-gold">unforgettable
-             session.</span> 
+            Two Experts. One <br /> <span className=" text-gold">Unforgettable
+             Session.</span> 
           </h2>
 
           <p className="text-gray-900 mt-4 text-md">

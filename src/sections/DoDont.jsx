@@ -19,17 +19,17 @@ const dontItems = [
 const DoDont = () => (
   <section id="philosophy" className="bg-ivory py-8 lg:py-12">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-       {/* HEADER */}
-        <div className="text-center max-w-7xl mx-auto  mb-16">
-          <p className="text-lg text-gold font-medium mb-2">
-        OUR PHILOSOPHY
-          </p>
-          <h2 className="font-display   text-4xl drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)]  sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-ink mb-5">
-           The right decision, <span className='text-gold '> not the fastest one</span> 
-          </h2>
-         
-        </div>
-    
+      {/* HEADER */}
+      <div className="text-center max-w-7xl mx-auto  mb-16">
+        <p className="text-lg text-gold font-medium mb-2">
+          OUR PHILOSOPHY
+        </p>
+        <h2 className="font-display   text-4xl drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)]  sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-ink mb-5">
+          The Right Decision, <span className='text-gold '> Not The Fastest One</span>
+        </h2>
+
+      </div>
+
       <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-12">
         {/* What we do */}
         <div data-testid="what-we-do" className="bg-white border border-gold/40 p-10 shadow-sm">

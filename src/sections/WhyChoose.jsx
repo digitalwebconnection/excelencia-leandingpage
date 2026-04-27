@@ -96,8 +96,8 @@ const WhyChoose = () => {
           </p>
 
           <h2 className="font-display text-4xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-black mb-14">
-            Numbers that speak{" "} <br />
-            <span className="text-gold">for themselves</span>
+            Numbers That Speak{" "} <br />
+            <span className="text-gold">for Themselves</span>
           </h2>
         </div>
 

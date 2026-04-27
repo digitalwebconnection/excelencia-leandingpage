@@ -23,34 +23,35 @@ const HomePage = () => {
 
       {/* Main Content */}
 
-        {/* Hero / Registration Section */}
-        <Hero />
-        
-        {/* What You'll Learn Section */}
-        <WhatYoullLearn />
-          {/* Hosts Section */}
-        <Hosts />
+      {/* Hero / Registration Section */}
+      <Hero />
 
-        {/* About Section */}
-        <About />
+      {/* What You'll Learn Section */}
+      <WhatYoullLearn />
+      
+      {/* Hosts Section */}
+      <Hosts />
 
-    
-        {/* Why Attend Section */}
-        <WhyAttend />
+      {/* About Section */}
+      <About />
 
-        {/* Services Section */}
-        <Services />
+      {/* Why Attend Section */}
+      <WhyAttend />
+
+      {/* Services Section */}
+      <Services />
 
       {/* Why Choose Section */}
-        <WhyChoose />
-        {/* Process Section */}
-        <Process />
+      <WhyChoose />
 
-        {/* Reviews / Testimonials Section */}
-        <Reviews />
-                {/* Do's and Don'ts Section */}
-        <DoDont />
+      {/* Process Section */}
+      <Process />
 
+      {/* Reviews / Testimonials Section */}
+      <Reviews />
+
+      {/* Do's and Don'ts Section */}
+      <DoDont />
 
       {/* Footer */}
       <Footer />

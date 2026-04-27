@@ -39,7 +39,7 @@ const Process = () => (
           SIMPLE PROCESS
         </p>
         <h2 className="font-display max-w-3xl mx-auto text-4xl drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-ink mb-5">
-          Five steps. <br />  <span className="text-gold"> One successful journey.</span>
+          Five Steps. <br />  <span className="text-gold"> One Successful Journey.</span>
         </h2>
       </motion.div>
 

@@ -51,7 +51,7 @@ const Services = () => (
            OUR SERVICES
           </p>
           <h2 className="font-display  max-w-2xl mx-auto text-4xl drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)]  sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight text-ink mb-5">
-           Complete guidance,  <br /> <span className='text-gold '>start to finish.</span> 
+           Complete Guidance,  <br /> <span className='text-gold '>Start to Finish.</span> 
           </h2>
           <p className="text-gray-600 mt-4 ">
             From your first counselling call to your first day in the UK — we walk the entire journey with you.

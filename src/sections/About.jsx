@@ -12,7 +12,7 @@ const About = () => (
             <span className="gold-rule" />
           </div>
           <h2 className="font-display font-semibold text-3xl drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-4xl lg:text-5xl leading-[1.3] tracking-tight text-ink mb-8">
-            Study abroad dreams, <span className='text-gold'>crafted into reality.</span>
+            Study abroad Dreams, <span className='text-gold'>Crafted Into Reality.</span>
           </h2>
           {/* Stats strip */}
           <div className="flex gap-8 mb-8 pt-6 border-t border-black">
@@ -26,13 +26,13 @@ const About = () => (
               <p className="text-xs uppercase tracking-widest text-muted mt-1">Visa Success Rate</p>
             </div>
           </div>
-          <p className="text-black leading-relaxed mb-6">
+          <p className="text-black text-justify leading-relaxed mb-6">
             Excelencia International is a premier study-abroad consultancy dedicated to turning
             international education ambitions into reality. With years of hands-on experience,
             our team has helped over a thousand students secure admissions, scholarships, and visas
             at top UK universities.
           </p>
-          <p className="text-black leading-relaxed">
+          <p className="text-black text-justify leading-relaxed">
             We believe every student deserves honest, personalised guidance — not cookie-cutter
             advice. From your first free counselling session to your first day on campus, we walk
             every step of the journey with you, ensuring clarity, confidence, and the best possible

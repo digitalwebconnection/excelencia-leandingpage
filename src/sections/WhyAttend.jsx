@@ -45,7 +45,7 @@ const WhyAttend = () => (
       <h2 className="font-display text-4xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-white mb-14">
         Seats are limited.<br />
         <span className="text-gold underline underline-offset-8 decoration-2 decoration-white">
-          Your future isn't.
+          Your Future isn't.
         </span>
       </h2>
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 mb-14">
