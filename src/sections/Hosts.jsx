@@ -20,7 +20,7 @@ const hosts = [
 const Hosts = () => {
   return (
     <section className="bg-[#f6f1e9] py-10">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-7xl mx-auto px-6 text-center">
 
         {/* HEADER */}
         <div className="mb-10">
@@ -39,7 +39,7 @@ const Hosts = () => {
         </div>
 
         {/* HOST GRID */}
-        <div className="grid md:grid-cols-2 gap-12 items-start max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-12 items-start max-w-4xl mx-auto">
 
           {hosts.map((host, i) => (
             <div key={i} className="text-left p-4 ">
@@ -49,7 +49,7 @@ const Hosts = () => {
                 <img
                   src={host.img} // ✅ FIXED
                   alt={host.name}
-                  className="w-full bg-white h-105 md:h-125 object-cover object-top"
+                  className="w-full bg-white h-105 md:h-100 object-cover object-top"
                 />
               </div>
 
