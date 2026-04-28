@@ -195,7 +195,7 @@ const Hero = () => {
           <div className="fade-in-up">
             {/* Eyebrow pill */}
             <div className="inline-flex items-center gap-2 border rounded-lg border-gold/60 px-4 py-2 mb-8">
-              <span className="text-lg drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)] tracking-[0.15em] uppercase text-gold font-semibold">
+              <span className="text-lg  drop-shadow-[0_2px_0px_rgba(0,0,0,0.8)] tracking-[0.15em] uppercase text-gold font-semibold">
                  FREE LIVE WEBINAR
               </span>
             </div>

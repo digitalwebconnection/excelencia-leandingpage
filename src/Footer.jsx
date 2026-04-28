@@ -23,9 +23,9 @@ const FacebookIcon = () => (
 /* CONTACT SECTION                                                     */
 /* ------------------------------------------------------------------ */
 export const Contact = () => (
-  <section id="contact" className="bg-ivory py-24 lg:py-32">
+  <section id="contact" className="bg-ivory py-14 lg:py-32">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="grid lg:grid-cols-2 gap-16 items-start">
+      <div className="grid lg:grid-cols-2 gap-10  md:gap-16 items-start">
         {/* Left: Contact info */}
         <div>
           <div className="flex items-center gap-3 mb-4">
@@ -163,8 +163,8 @@ export const Footer = () => (
     data-testid="site-footer"
     className="bg-ink text-white"
   >
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-12 mb-12">
         {/* Col 1-2: Brand */}
         <div className="lg:col-span-2">
           <img

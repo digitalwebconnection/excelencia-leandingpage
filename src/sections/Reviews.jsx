@@ -79,11 +79,11 @@ const Reviews = () => {
 
         {/* HEADER */}
         <div className="text-center max-w-3xl mx-auto mb-6">
-          <p className="text-lg text-gold font-medium mb-2">
+          <p className="text-sm md:text-lg text-gold font-medium mb-2">
             STUDENT STORIES
           </p>
 
-          <h2 className="font-display max-w-xl mx-auto text-4xl sm:text-5xl lg:text-6xl text-ink mb-5">
+          <h2 className="font-display max-w-xl mx-auto text-3xl sm:text-5xl lg:text-6xl text-ink mb-5">
             Real Journeys. <br />
             <span className="text-gold">Real Results.</span>
           </h2>
@@ -94,11 +94,11 @@ const Reviews = () => {
           <div
             className="flex transition-transform duration-700 ease-in-out"
             style={{
-              transform: `translateX(-${(index * 100) / visibleCards}%)`,
+              transform: `translateX(-${(index * 260) / visibleCards}%)`,
             }}
           >
             {extendedReviews.map((review, i) => (
-              <div key={i} className="w-1/3 shrink-0 px-3">
+              <div key={i} className="md:w-1/3 w-60 shrink-0 px-3">
                 <div className="bg-white p-6 border border-black/40 shadow-md rounded-xl h-full hover:shadow-xl transition">
                   {/* STARS */}
                   <div className="flex mb-3">

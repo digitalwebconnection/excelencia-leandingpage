@@ -86,23 +86,23 @@ const WhyChoose = () => {
   }, []);
 
   return (
-    <section id="why-choose" className="bg-gray-50 py-16">
+    <section id="why-choose" className="bg-gray-50 py-8 md:py-16">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* HEADER */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <p className="text-lg text-gold font-medium mb-2">
+        <div className="text-center max-w-3xl mx-auto mb-8 md:mb-16">
+          <p className="text-sm md:text-lg text-gold font-medium mb-2">
             WHY CHOOSE EXCELENCIA
           </p>
 
-          <h2 className="font-display text-4xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-black mb-14">
+          <h2 className="font-display text-3xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-black mb-14">
             Numbers That Speak{" "} <br />
             <span className="text-gold">for Themselves</span>
           </h2>
         </div>
 
         {/* STATS GRID */}
-        <div className="grid grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-4">
 
           {stats.map((stat, i) => {
             const Icon = stat.icon;

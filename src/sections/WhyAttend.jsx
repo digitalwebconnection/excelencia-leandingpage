@@ -39,16 +39,16 @@ const WhyAttend = () => (
     <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <div className="flex items-center gap-3 mb-4 justify-center">
         <span className="gold-rule" />
-        <span className=" text-lg text-white ">WHY YOU SHOULD ATTEND</span>
+        <span className=" text-sm md:text-lg text-white ">WHY YOU SHOULD ATTEND</span>
         <span className="gold-rule" />
       </div>
-      <h2 className="font-display text-4xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-white mb-14">
+      <h2 className="font-display text-3xl font-semibold drop-shadow-[0_1px_0px_rgba(0,0,0,0.8)] sm:text-5xl lg:text-6xl  text-white mb-14">
         Seats are limited.<br />
         <span className="text-gold underline underline-offset-8 decoration-2 decoration-white">
           Your Future isn't.
         </span>
       </h2>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 mb-14">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 mb-5 md:mb-14">
         {whyItems.map((item, i) => (
           <div
             key={i}
@@ -60,16 +60,7 @@ const WhyAttend = () => (
           </div>
         ))}
       </div>
-      <a
-        href="#webinar"
-        className="  rounded-2xl bg-linear-to-r from-gold to-blue-950 px-10 py-2 text-white text-lg font-semibold inline-flex items-center gap-2"
-        onClick={(e) => {
-          e.preventDefault();
-          document.querySelector('#webinar')?.scrollIntoView({ behavior: 'smooth' });
-        }}
-      >
-        Secure your spot now →
-      </a>
+     
     </div>
   </section>
 );
